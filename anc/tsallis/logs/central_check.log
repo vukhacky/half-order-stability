@@ -1,0 +1,3 @@
+Contact coefficient: verified both endpoints, with relative bias correction
+Large influence: verified 390 intervals; margin above 18043 / 10^6
+Bregman inequality: verified 16565 boxes; maximum depth 21

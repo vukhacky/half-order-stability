@@ -1,0 +1,2 @@
+OK 5 329802 329803 degree 24 {'S2': 2, 'Ts': 5, 'S4': 1, 'C': 4, 'S3': 150}
+Anchor rho=16/25 verified: relative margin >= .04*m^2+.10*m^8+.30*m^16. {'Ts': 6}
