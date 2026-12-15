@@ -1,0 +1,10 @@
+# External dependencies and locally rebuilt objects
+.lake/
+.check/
+.fresh/
+__pycache__/
+*.olean
+*.ilean
+*.trace
+.replay*/
+.plan/

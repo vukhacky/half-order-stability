@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "UnbalancedNineG2Up513StripFast54",
+  "scope": "completed non-singleton leaf",
+  "source_file": "UnbalancedNineG2Up513StripFast54.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "ordinary Lean source compilation with existing imported objects",
+  "historical_receipt": {
+    "checkpoint": "54D",
+    "member": "project/work52/compile_logs/UnbalancedNineG2Up513StripFast54.json",
+    "sha256": "042aafaed7f53e4859e85df09f1c54091f1ec538c1bfff58e33562e93a3790ba",
+    "bytes": 1127
+  },
+  "historical_log": {
+    "checkpoint": "54D",
+    "member": "project/work52/compile_logs/UnbalancedNineG2Up513StripFast54.log",
+    "sha256": "87763ff6b69bd81373899231e25fe061aee8363b5b58c5cd079b693fa1bed726",
+    "bytes": 129
+  },
+  "historical_checkpoint_manifest_sha256": "1086fb39cd40747dfc4c41d514f88365ba820d82dbdf3c10a68b1a8e79fb5225",
+  "recorded_fields": {
+    "module": "UnbalancedNineG2Up513StripFast54",
+    "status": "compiled",
+    "start_utc": "2026-12-14T11:37:19.578222+00:00",
+    "end_utc": "2026-12-14T11:37:28.028561+00:00",
+    "source_sha256": "2148f7e7dd9926e50c7d2c9e9e445e45719aa7ba3813cc6c523f5520c44b3687",
+    "object_sha256": "da7be25b7ab755f31836712585f602c2d6310a6368a15093f53ad416ffcfb171",
+    "object_bytes": 149736,
+    "exit_code": 0,
+    "source_unchanged": true,
+    "stop_reason": "",
+    "seconds": 8.450351213999966,
+    "max_rss_mib": 2528.65625
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false
+  },
+  "printed_axiom_reports": [
+    {
+      "theorem": "HalfOrder.UnbalancedBase54.NineG2Up513.leaf_strip_positive_fast54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axiom_check_scope": "the named declarations in printed_axiom_reports",
+  "historical_dependency_note": "The curvature dependency was reconstructed from historical logical declarations, not freshly recompiled from its original source. See curvature-restoration.json. The newly compiled target is ordinary source."
+}

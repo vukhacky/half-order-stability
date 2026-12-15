@@ -1,0 +1,129 @@
+{
+  "browsable_module_count": 74,
+  "groups": {
+    "critical12": {
+      "module_count": 23348,
+      "roots": [
+        "Critical12Narrow53"
+      ],
+      "source_bytes": 719515315
+    },
+    "finite12": {
+      "module_count": 22750,
+      "roots": [
+        "Finite12Full53"
+      ],
+      "source_bytes": 616020021
+    },
+    "holder12": {
+      "module_count": 22774,
+      "roots": [
+        "Holder12Full53"
+      ],
+      "source_bytes": 616128710
+    },
+    "pilot_box": {
+      "module_count": 1432,
+      "roots": [
+        "PilotBoxObstruction54"
+      ],
+      "source_bytes": 299661983
+    },
+    "quartic_pilot": {
+      "module_count": 1103,
+      "roots": [
+        "Coupled54.QuarticMultiplierPilot54"
+      ],
+      "source_bytes": 9328433
+    },
+    "singleton9": {
+      "module_count": 767,
+      "roots": [
+        "UnbalancedConcavity54"
+      ],
+      "source_bytes": 4871871
+    },
+    "strip9": {
+      "module_count": 818,
+      "roots": [
+        "UnbalancedNineG2Up513StripFast54"
+      ],
+      "source_bytes": 6877585
+    },
+    "transition446": {
+      "module_count": 3159,
+      "roots": [
+        "Assemble54B"
+      ],
+      "source_bytes": 240154414
+    },
+    "walsh12": {
+      "module_count": 22761,
+      "roots": [
+        "Walsh12Full53"
+      ],
+      "source_bytes": 616077372
+    }
+  },
+  "hash_files": [
+    {
+      "path": "source-hashes/part-001.json",
+      "sha256": "ae98cbfdbaac46b3fe6fc7c2c4cf9cd09acd0a523d1c7b9d516b37783bd0e285",
+      "size": 384224
+    },
+    {
+      "path": "source-hashes/part-002.json",
+      "sha256": "83b9937f2588b2e43fbde31ca92af6ad40486a4818c6e1fa28a5fdef4cf76333",
+      "size": 383889
+    },
+    {
+      "path": "source-hashes/part-003.json",
+      "sha256": "e49be1a2968d5c3af4dae7298c3d14191a6885ad57316dc6851dfcb8cbbf88c6",
+      "size": 383515
+    },
+    {
+      "path": "source-hashes/part-004.json",
+      "sha256": "db326c7bf0cb917573986e5f063e331518e864d2db954882df0071d9e0311e0a",
+      "size": 383202
+    },
+    {
+      "path": "source-hashes/part-005.json",
+      "sha256": "11df4ec0a54b95fc07d40d44681e08f74068d214b990b40a7444f569e00b19e8",
+      "size": 383309
+    },
+    {
+      "path": "source-hashes/part-006.json",
+      "sha256": "152210132ab47a85e124a16d553a584cd30d587d656edc739b95068904f53017",
+      "size": 383782
+    },
+    {
+      "path": "source-hashes/part-007.json",
+      "sha256": "80e4969a4beaa3be65d31017e4e97d62a765bcb4448d990278b0d9f364c54f97",
+      "size": 384210
+    },
+    {
+      "path": "source-hashes/part-008.json",
+      "sha256": "6f2463d6d42481bc810ee2fc6a3d4b38cc7fff301f9f32ee9620b4b93d443a12",
+      "size": 49128
+    }
+  ],
+  "lean_version": "4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "module_count": 26879,
+  "schema_version": 1,
+  "source_bytes": 1252005520,
+  "source_lines": 1859205,
+  "source_root": ".",
+  "targets": [
+    "Finite12Full53",
+    "Walsh12Full53",
+    "Holder12Full53",
+    "Critical12Narrow53",
+    "Assemble54B",
+    "PilotBoxObstruction54",
+    "UnbalancedConcavity54",
+    "UnbalancedNineG2Up513StripFast54",
+    "Coupled54.QuarticMultiplierPilot54"
+  ],
+  "verification": "Complete project-source import closure and byte hashes checked during packaging. Historical Lean checks are documented separately; no fresh full-source compilation is asserted."
+}

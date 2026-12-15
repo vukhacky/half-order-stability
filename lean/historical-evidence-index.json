@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "purpose": "historical result provenance; no fresh whole-closure rebuild asserted",
+  "all_targets_source_and_object_hash_bound": true,
+  "targets": [
+    {
+      "module": "Finite12Full53",
+      "scope": "all-correlations finite-support theorem",
+      "source_sha256": "a5a3218075cc87701153225636ec2bc12a7e937783906f9a6e4154c18bd7c3f6",
+      "historical_object_sha256": "dc267a985550e72a582d47f746dd44247e3b270f0c1e746a95eaedcafae4b5f6",
+      "receipt_file": "receipts/Finite12Full53.json",
+      "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations"
+    },
+    {
+      "module": "Walsh12Full53",
+      "scope": "completed Walsh support and restriction-tree extension",
+      "source_sha256": "9a85c67d725e88c1f4ee315802d1b37f7a9ae661998438fd82a178420dd50292",
+      "historical_object_sha256": "cd35e9bc202050eff4c51dbfd72aefad373dfd7f9f2b3ed867e27306e7edac8b",
+      "receipt_file": "receipts/Walsh12Full53.json",
+      "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations"
+    },
+    {
+      "module": "Holder12Full53",
+      "scope": "completed Holder neighborhood and Walsh-mass extension",
+      "source_sha256": "7b4b565c085e8960dfa9704f80abb898008cd4291bbcd202cf8a7f088e303d63",
+      "historical_object_sha256": "9a68435f5c5d73d82d85964096f94022ad258e80c117c0cd8898b6d5814e1845",
+      "receipt_file": "receipts/Holder12Full53.json",
+      "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations"
+    },
+    {
+      "module": "Critical12Narrow53",
+      "scope": "completed first-contact reduction",
+      "source_sha256": "22ec2123193bd5a909b929b27a406a84e2bdd168b7355d43a68d8cc403fe883d",
+      "historical_object_sha256": "87d76792e86ad6b482e71795848bdc6f6c465013ac4abfebfd5d8c0e64240c33",
+      "receipt_file": "receipts/Critical12Narrow53.json",
+      "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations"
+    },
+    {
+      "module": "Assemble54B",
+      "scope": "completed transition-chart aggregate",
+      "source_sha256": "9b5f8e9f74ded6df2c67ad6c1b467fa4a970bf792f97599c5a178878bb8e039c",
+      "historical_object_sha256": "07c07ce5e1fca87f0f254da86f74b2b29246069dae45d873b25136b1e3db2327",
+      "receipt_file": "receipts/Assemble54B.json",
+      "method": "ordinary Lean source compilation with existing imported objects"
+    },
+    {
+      "module": "PilotBoxObstruction54",
+      "scope": "completed proper-sub-box obstruction",
+      "source_sha256": "de547efda92040753b7b2aa24f43b79cdc3752a52dd594836c53623f7ea2c8b8",
+      "historical_object_sha256": "0cb97aad7e1b85e393e6a11035364e814264e7f3968bab505a9b37387e5a25e7",
+      "receipt_file": "receipts/PilotBoxObstruction54.json",
+      "method": "ordinary Lean source compilation with existing imported objects"
+    },
+    {
+      "module": "UnbalancedConcavity54",
+      "scope": "completed unbalanced singleton family",
+      "source_sha256": "eccb177cf4e766a9342124bb2ab117557359a7de91d511612569039b52228a02",
+      "historical_object_sha256": "a1be7c63b2a3b912e44152547a0f4096e9ed71148694f4bb4eec1cd96c99f13d",
+      "receipt_file": "receipts/UnbalancedConcavity54.json",
+      "method": "ordinary Lean source compilation with existing imported objects"
+    },
+    {
+      "module": "UnbalancedNineG2Up513StripFast54",
+      "scope": "completed non-singleton leaf",
+      "source_sha256": "2148f7e7dd9926e50c7d2c9e9e445e45719aa7ba3813cc6c523f5520c44b3687",
+      "historical_object_sha256": "da7be25b7ab755f31836712585f602c2d6310a6368a15093f53ad416ffcfb171",
+      "receipt_file": "receipts/UnbalancedNineG2Up513StripFast54.json",
+      "method": "ordinary Lean source compilation with existing imported objects"
+    },
+    {
+      "module": "Coupled54.QuarticMultiplierPilot54",
+      "scope": "completed local quartic bound",
+      "source_sha256": "62eda67b17bf2e2572fb52d302ce3e66d2154c01728404e86e5b8a89ddf508f7",
+      "historical_object_sha256": "73b9a430bd4d05b6211740608465741eb47b55b2a5b6473a59a36816ae665a34",
+      "receipt_file": "receipts/Coupled54.QuarticMultiplierPilot54.json",
+      "method": "ordinary Lean source compilation with existing imported objects"
+    }
+  ]
+}

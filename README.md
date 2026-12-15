@@ -3,7 +3,7 @@
 **Author:** Vu Khac Ky  
 **Manuscript:** 14 December 2026, 82 pages
 
-This repository contains the manuscript, its LaTeX source, and the exact-arithmetic programs used to check the finite inequalities in the proofs.
+This repository contains the manuscript, its LaTeX source, exact-arithmetic verification programs, and selected sources and historical checking records from the Lean 4 formalization.
 
 ## Files
 
@@ -16,6 +16,8 @@ This repository contains the manuscript, its LaTeX source, and the exact-arithme
 | [anc/tsallis/](anc/tsallis/) | Finite-inequality verifiers for Theorem 1.2 |
 | [anc/README.md](anc/README.md) | Compilation instructions and correspondence with the appendices |
 | [anc/REFERENCES.md](anc/REFERENCES.md) | Bibliographic and attribution checks for the 41 references |
+| [lean/](lean/) | Selected Lean sources, a dependency-closed foundation subset, and historical checking records |
+| [lean/STATUS.md](lean/STATUS.md) | Exact formalization scope and historical checking evidence |
 | [SHA256SUMS](SHA256SUMS) | SHA-256 hashes of the distributed files |
 
 Theorem 1.1 concerns the one-sided half-order comparison for balanced Boolean functions. Theorem 1.2 concerns order-half Tsallis mutual information for arbitrary means. Theorem 1.3 is quoted from the companion manuscript *Higher-Order Noise Stability on the Boolean Cube*.
@@ -54,7 +56,25 @@ The drivers certify the finite inequalities identified in the paper. Section 8 a
 
 ## Lean 4 formalization
 
-The manuscript records the formalization status as of 14 December 2026. The separate Lean 4 development verifies the inequality in Theorem 1.1 at all correlations for balanced functions depending on at most twelve coordinates. Extension to arbitrary dimension and formalization of Theorems 1.2 and 1.3 are in progress. This repository snapshot contains the manuscript and the Python/C++ verification packages; it does not contain the separate Lean development.
+The [Lean sources](lean/) currently include **74 browsable modules**. A
+**37-module foundation subset** has all its local source dependencies present;
+its separate manifest supports source-integrity checks and foundation builds.
+The generated source archives needed by the nine theorem entry points are
+not yet published. See [source availability](lean/PUBLICATION.md),
+[current build instructions](lean/README.md), and
+[the precise target statements](lean/TARGETS.md).
+
+The historical completed theorem covers every correlation for balanced
+functions with at most twelve active coordinates, in arbitrary ambient
+dimension, including equality cases. The transition aggregate certifies
+**446 of 1,144 charts**. The remaining 698 charts, extension to arbitrary active
+dimension, and unrestricted formalizations of Theorems 1.2 and 1.3 remain in
+progress in the 14 December 2026 source snapshot.
+
+The published entry sources match historical Lean checking records. No fresh
+Lean compilation was performed for this publication. The current checkout
+alone does not contain the complete generated-source dependencies of those
+entry points; see [the verification report](lean/VERIFICATION.md).
 
 ## Check the downloaded files
 

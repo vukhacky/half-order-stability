@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "Coupled54.QuarticMultiplierPilot54",
+  "scope": "completed local quartic bound",
+  "source_file": "Coupled54/QuarticMultiplierPilot54.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "ordinary Lean source compilation with existing imported objects",
+  "historical_receipt": {
+    "checkpoint": "54D",
+    "member": "project/work52/compile_logs/Coupled54/QuarticMultiplierPilot54.json",
+    "sha256": "d9c54310c77dbc81f7ec044ae7d657729a8c60f1c495bb676c12172cfbeff629",
+    "bytes": 1119
+  },
+  "historical_log": {
+    "checkpoint": "54D",
+    "member": "project/work52/compile_logs/Coupled54/QuarticMultiplierPilot54.log",
+    "sha256": "ea64c07b7800a237a9c38af20e644a5a61ee5550e7b02424b396d6dc2a8f0936",
+    "bytes": 1089
+  },
+  "historical_checkpoint_manifest_sha256": "1086fb39cd40747dfc4c41d514f88365ba820d82dbdf3c10a68b1a8e79fb5225",
+  "recorded_fields": {
+    "module": "Coupled54/QuarticMultiplierPilot54",
+    "status": "compiled",
+    "start_utc": "2026-12-14T12:17:24.325733+00:00",
+    "end_utc": "2026-12-14T12:17:31.826623+00:00",
+    "source_sha256": "62eda67b17bf2e2572fb52d302ce3e66d2154c01728404e86e5b8a89ddf508f7",
+    "object_sha256": "73b9a430bd4d05b6211740608465741eb47b55b2a5b6473a59a36816ae665a34",
+    "object_bytes": 687280,
+    "exit_code": 0,
+    "source_unchanged": true,
+    "stop_reason": "",
+    "seconds": 7.500915040996915,
+    "max_rss_mib": 2622.1640625
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false
+  },
+  "printed_axiom_reports": [
+    {
+      "theorem": "HalfOrder.Middle.N51.Coupled54.Quartic54.Pilot54.checked",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.N51.Coupled54.Quartic54.Pilot54.polynomial_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.N51.Coupled54.Quartic54.Pilot54.kernel_at_least_ten54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axiom_check_scope": "the named declarations in printed_axiom_reports"
+}

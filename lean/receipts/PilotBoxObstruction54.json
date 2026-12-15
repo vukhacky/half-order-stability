@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "PilotBoxObstruction54",
+  "scope": "completed proper-sub-box obstruction",
+  "source_file": "PilotBoxObstruction54.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "ordinary Lean source compilation with existing imported objects",
+  "historical_receipt": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/PilotBoxObstruction54.json",
+    "sha256": "ab49995ae912b51e9129c2f1b1ed6fa92e4752c753552b6a427b8110259c282f",
+    "bytes": 1090
+  },
+  "historical_log": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/PilotBoxObstruction54.log",
+    "sha256": "9e1dccc2292819784b96d55293ce6413fef392f6e79255a39992328702701527",
+    "bytes": 166
+  },
+  "historical_checkpoint_manifest_sha256": "63ed444043b139a44c1ffe9078a2a954be2b8a69a646a9bedbb6b26faf9059c0",
+  "recorded_fields": {
+    "module": "PilotBoxObstruction54",
+    "status": "compiled",
+    "start_utc": "2026-12-14T11:04:11.288606+00:00",
+    "end_utc": "2026-12-14T11:04:16.513885+00:00",
+    "source_sha256": "de547efda92040753b7b2aa24f43b79cdc3752a52dd594836c53623f7ea2c8b8",
+    "object_sha256": "0cb97aad7e1b85e393e6a11035364e814264e7f3968bab505a9b37387e5a25e7",
+    "object_bytes": 246024,
+    "exit_code": 0,
+    "source_unchanged": true,
+    "stop_reason": "",
+    "seconds": 5.225289138004882,
+    "max_rss_mib": 2566.85546875
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false
+  },
+  "printed_axiom_reports": [
+    {
+      "theorem": "HalfOrder.Middle.N51.Coupled54.PolynomialBonus54.Data.PB54D2Pilot.Qualified.explicit_box_obstruction54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axiom_check_scope": "the named declarations in printed_axiom_reports"
+}

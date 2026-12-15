@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "Holder12Full53",
+  "scope": "completed Holder neighborhood and Walsh-mass extension",
+  "source_file": "Holder12Full53.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations",
+  "historical_receipt": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Holder12Full53.json",
+    "sha256": "e59c6520eb7f65e5cc8ae9b7b0a573d7e19a880feeac2506692926ac3468e92d",
+    "bytes": 2055
+  },
+  "historical_log": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Holder12Full53.log",
+    "sha256": "bb77657286bb71d77793c35d76057a17f135ca9a6ba1ced018c4de7c65a7c086",
+    "bytes": 613
+  },
+  "historical_checkpoint_manifest_sha256": "c2e36c123955c38365ca787d818151673cda1440e2efb0175f82c09b90d43a14",
+  "recorded_fields": {
+    "module": "Holder12Full53",
+    "target": "HalfOrder.SortedChord52.Certified12.Holder53.mass_reduction",
+    "status": "compiled",
+    "start_utc": "2026-12-14T03:55:11.891493+00:00",
+    "end_utc": "2026-12-14T03:56:04.799106+00:00",
+    "source_sha256": "7b4b565c085e8960dfa9704f80abb898008cd4291bbcd202cf8a7f088e303d63",
+    "object_sha256": "9a68435f5c5d73d82d85964096f94022ad258e80c117c0cd8898b6d5814e1845",
+    "object_bytes": 67136,
+    "driver_sha256": "12f3bc8fa20f24f94cd540ebcb28303f380e9d47f4c3d5789997071fa16e3f1a",
+    "kernel_report_sha256": "63d261045e3ac3f61b1ee6e4022fcd0191a0dc9b4eec60f73ac7adbf274fcd70",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "driver_unchanged": true,
+    "stop_reason": "",
+    "seconds": 52.9075166420007,
+    "max_rss_mib": 4633.80078125,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.Holder53.constants",
+      "HalfOrder.SortedChord52.HolderGeneral53.editFactor.eq_1",
+      "HalfOrder.SortedChord52.Certified12.Holder53.mass_reduction",
+      "HalfOrder.SortedChord52.Certified12.Holder53.edit_factor"
+    ],
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "transitive_constants": 658803
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false,
+    "driver_hash_matches_receipt": true,
+    "kernel_report_hash_matches_receipt": true
+  },
+  "printed_axiom_reports": [],
+  "historical_kernel_report": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Holder12Full53_kernel.json",
+    "sha256": "63d261045e3ac3f61b1ee6e4022fcd0191a0dc9b4eec60f73ac7adbf274fcd70",
+    "bytes": 2434
+  },
+  "kernel_report_fields": {
+    "trust_level": 0,
+    "transitive_constants": 658803,
+    "target_type": "Exists.{1} Real (fun (c : Real) => And (LT.lt.{0} Real Real.instLT (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) c) (And (HalfOrder.SortedChord52.HolderGeneral53.Holds (OfNat.ofNat.{0} Nat 12 (instOfNatNat 12)) c) (And (forall {n : Nat} {f : (HalfOrder.Cube n) -> Bool}, (HalfOrder.Balanced n f) -> (Not (HalfOrder.SortedChord52.Certified12.Holder53.LargeMass c n f)) -> (And (HalfOrder.SortedChord52.Sharp n f) (And (HalfOrder.SortedChord52.Sharp n (fun (y : HalfOrder.Cube n) => Bool.not (f y))) (forall (\u03c1 : Real), (LE.le.{0} Real Real.instLE (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) \u03c1) -> (LE.le.{0} Real Real.instLE \u03c1 (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))) -> (And (LE.le.{0} Real Real.instLE (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) (HalfOrder.HighNoise.hellingerGapRho n \u03c1 f)) (Iff (Eq.{1} Real (HalfOrder.HighNoise.hellingerGapRho n \u03c1 f) (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero))) (Or (Eq.{1} Real \u03c1 (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero))) (Or (Eq.{1} Real \u03c1 (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))) (HalfOrder.SignedDictator n f))))))))) (Iff HalfOrder.HalfOrderClaim (forall (n : Nat) (f : (HalfOrder.Cube n) -> Bool) (p : Real), (HalfOrder.SortedChord52.Certified12.Holder53.LargeMass c n f) -> (Not (HalfOrder.GlobalContact52.Critical (OfNat.ofNat.{0} Nat 12 (instOfNatNat 12)) n f p)))))))",
+    "target": "HalfOrder.SortedChord52.Certified12.Holder53.mass_reduction",
+    "status": "source elaborated and kernel readback checked",
+    "source_elaboration": true,
+    "serialized_declarations_equal": true,
+    "seconds": 51,
+    "positive_test_checked": true,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.Holder53.constants",
+      "HalfOrder.SortedChord52.HolderGeneral53.editFactor.eq_1",
+      "HalfOrder.SortedChord52.Certified12.Holder53.mass_reduction",
+      "HalfOrder.SortedChord52.Certified12.Holder53.edit_factor"
+    ],
+    "new_constants": 6,
+    "negative_test_rejected": true,
+    "module": "Holder12Full53",
+    "load_extensions": true,
+    "header_imports_preserved": true,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "axiom_check_scope": "all new theorem declarations in this module"
+}

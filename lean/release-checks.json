@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-12-14",
+  "scope": "completed Lean components; historical checks and current packaging checks distinguished",
+  "source_modules": 26879,
+  "source_lines": 1859205,
+  "source_bytes": 1252005520,
+  "entry_modules": [
+    "Finite12Full53",
+    "Walsh12Full53",
+    "Holder12Full53",
+    "Critical12Narrow53",
+    "Assemble54B",
+    "PilotBoxObstruction54",
+    "UnbalancedConcavity54",
+    "UnbalancedNineG2Up513StripFast54",
+    "Coupled54.QuarticMultiplierPilot54"
+  ],
+  "source_hashes_verified": 26879,
+  "unresolved_local_imports": 0,
+  "archives_verified": 41,
+  "archived_source_files_verified": 26805,
+  "browsable_source_files_verified": 74,
+  "archive_round_trip": "all archive members extracted in a separate directory; every source SHA-256 and import checked",
+  "finite12_dependency_modules": 22750,
+  "import_parser_comparison": {
+    "modules": 26879,
+    "differences": 0,
+    "errors": 0
+  },
+  "packaging_script_tests": {
+    "passed": 15,
+    "compiler_fixtures": "explicit stubs; no Lean compiler used"
+  },
+  "historical_target_receipts": {
+    "verified": 9,
+    "source_object_receipt_log_hashes_match": true,
+    "evidence_index": "historical-evidence-index.json"
+  },
+  "release_time_lean_compilation": false,
+  "fresh_full_source_build": false,
+  "source_scan": {
+    "sorry_or_sorryAx": 0,
+    "native_decide": 0,
+    "custom_axiom_commands": 0,
+    "unsafe_commands_in_selected_source_closure": 0,
+    "admit_word_occurrences": 4,
+    "admit_occurrence_context": "English comments only"
+  },
+  "scripts": {
+    "build.py": "cb92ff2df098af5c1629b460cf0eb2e5b93b4801dd267a48185e6de67428f536",
+    "unpack.py": "3876dac63304d49c91db1f8ad3fca01d017b88a1ee381f7d1cae1cf25862bb09",
+    "tests/test_release_scripts.py": "4207fe89cb52663ff3c1f1d7ca1ee386fbbac8d2a165556cb341d71620b0c43d"
+  },
+  "archive_parts_verified": 460,
+  "source_hash_shards_verified": 8,
+  "multipart_archive_verification": "All 41 combined archive hashes, 460 part hashes, and 26,805 archived source hashes verified by the final streaming extractor.",
+  "counts_describe": "Full prepared source snapshot checked during packaging; current GitHub source availability is recorded separately.",
+  "public_availability": {
+    "publication_date": "2026-12-15",
+    "browsable_lean_modules": 74,
+    "dependency_closed_foundation_modules": 37,
+    "foundation_manifest": "published-source-manifest.json",
+    "generated_archive_parts_published": 0,
+    "generated_archive_parts_pending": 460,
+    "theorem_entry_sources_present": 9,
+    "theorem_entry_dependency_closures_available": false,
+    "fresh_lean_compilation_for_this_publication": false
+  }
+}

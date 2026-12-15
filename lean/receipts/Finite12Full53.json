@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "Finite12Full53",
+  "scope": "all-correlations finite-support theorem",
+  "source_file": "Finite12Full53.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations",
+  "historical_receipt": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Finite12Full53.json",
+    "sha256": "6a90ba3b7c05d6eda3c121ab0ee15fcc2205196c5fe5e96e37f727b03aa6db33",
+    "bytes": 2632
+  },
+  "historical_log": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Finite12Full53.log",
+    "sha256": "4fecc72ca5a51d4ac5b56c5a25646f106ff6e0ee8df309a1d517f66d4d282480",
+    "bytes": 598
+  },
+  "historical_checkpoint_manifest_sha256": "c2e36c123955c38365ca787d818151673cda1440e2efb0175f82c09b90d43a14",
+  "recorded_fields": {
+    "module": "Finite12Full53",
+    "target": "HalfOrder.SortedChord52.Certified12.all_rho",
+    "status": "compiled",
+    "start_utc": "2026-12-14T03:53:59.486086+00:00",
+    "end_utc": "2026-12-14T03:54:30.772107+00:00",
+    "source_sha256": "a5a3218075cc87701153225636ec2bc12a7e937783906f9a6e4154c18bd7c3f6",
+    "object_sha256": "dc267a985550e72a582d47f746dd44247e3b270f0c1e746a95eaedcafae4b5f6",
+    "object_bytes": 120496,
+    "driver_sha256": "12f3bc8fa20f24f94cd540ebcb28303f380e9d47f4c3d5789997071fa16e3f1a",
+    "kernel_report_sha256": "e34733fb198d23beb792ab53b4433fb7aa166e11d458701ab33b10da49539867",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "driver_unchanged": true,
+    "stop_reason": "",
+    "seconds": 31.285910228998546,
+    "max_rss_mib": 5081.09375,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.strict",
+      "_private.Finite12Full53.0._proof_1",
+      "HalfOrder.SortedChord52.Certified12.paper",
+      "HalfOrder.SortedChord52.Certified12.compact_margin",
+      "HalfOrder.SortedChord52.Certified12.bounded_dimension",
+      "HalfOrder.SortedChord52.Certified12.restriction_tree",
+      "HalfOrder.SortedChord52.Certified12.direct_rows",
+      "HalfOrder.SortedChord52.Certified12.obstruction",
+      "HalfOrder.SortedChord52.Certified12.cover_checked",
+      "HalfOrder.SortedChord52.Certified12.global_reduction",
+      "HalfOrder.SortedChord52.Certified12.uniform_rate",
+      "HalfOrder.SortedChord52.Certified12.covered_rows",
+      "HalfOrder.SortedChord52.Certified12.near_checked",
+      "HalfOrder.SortedChord52.Certified12.hellinger",
+      "HalfOrder.SortedChord52.Certified12.all_rho",
+      "HalfOrder.SortedChord52.Certified12.endpoint_rate"
+    ],
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "transitive_constants": 658689
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false,
+    "driver_hash_matches_receipt": true,
+    "kernel_report_hash_matches_receipt": true
+  },
+  "printed_axiom_reports": [],
+  "historical_kernel_report": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Finite12Full53_kernel.json",
+    "sha256": "e34733fb198d23beb792ab53b4433fb7aa166e11d458701ab33b10da49539867",
+    "bytes": 1630
+  },
+  "kernel_report_fields": {
+    "trust_level": 0,
+    "transitive_constants": 658689,
+    "target_type": "HalfOrder.SortedChord52.ActiveRhoClaim (OfNat.ofNat.{0} Nat 12 (instOfNatNat 12))",
+    "target": "HalfOrder.SortedChord52.Certified12.all_rho",
+    "status": "source elaborated and kernel readback checked",
+    "source_elaboration": true,
+    "serialized_declarations_equal": true,
+    "seconds": 29,
+    "positive_test_checked": true,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.strict",
+      "_private.Finite12Full53.0._proof_1",
+      "HalfOrder.SortedChord52.Certified12.paper",
+      "HalfOrder.SortedChord52.Certified12.compact_margin",
+      "HalfOrder.SortedChord52.Certified12.bounded_dimension",
+      "HalfOrder.SortedChord52.Certified12.restriction_tree",
+      "HalfOrder.SortedChord52.Certified12.direct_rows",
+      "HalfOrder.SortedChord52.Certified12.obstruction",
+      "HalfOrder.SortedChord52.Certified12.cover_checked",
+      "HalfOrder.SortedChord52.Certified12.global_reduction",
+      "HalfOrder.SortedChord52.Certified12.uniform_rate",
+      "HalfOrder.SortedChord52.Certified12.covered_rows",
+      "HalfOrder.SortedChord52.Certified12.near_checked",
+      "HalfOrder.SortedChord52.Certified12.hellinger",
+      "HalfOrder.SortedChord52.Certified12.all_rho",
+      "HalfOrder.SortedChord52.Certified12.endpoint_rate"
+    ],
+    "new_constants": 16,
+    "negative_test_rejected": true,
+    "module": "Finite12Full53",
+    "load_extensions": true,
+    "header_imports_preserved": true,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "axiom_check_scope": "all new theorem declarations in this module"
+}

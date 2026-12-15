@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical dependency restoration evidence",
+  "historical_receipt": {
+    "checkpoint": "54C",
+    "member": "project/logs/Session54/CurvatureOrdinaryRestoreAudit54.json",
+    "sha256": "56be1f859c123814dc1489b86c041b2049bdc583e916b5484a9454705c1e7523",
+    "bytes": 6933
+  },
+  "source_and_restored_object_hashes_verified_now": true,
+  "historical_source_recompiled": false,
+  "extension_metadata_restored": false,
+  "new_mathematical_results": 0,
+  "modules": [
+    {
+      "module": "HalfOrder.Middle.CurvatureAnalysis",
+      "bytes": 91496,
+      "sha256": "a775391ba5fd3cf97c988c6bb78db40904aee1af09250f75dc67da3a01a6b888",
+      "source_sha256": "44184d20e73dd600b7d56214f82f99502977cd3694aef706018a93287525ebb7",
+      "historical_original_object_sha256": "982baf14bf57433aa62291649ce041f48cca5fff3878d7799061f4f3f4b54e30",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureCalculus",
+      "bytes": 492888,
+      "sha256": "42b2f04cb97aca6093996b4911af4b28fbd55cd70666457953b430933ce4c7ea",
+      "source_sha256": "5c1732234e3595336d044af5e4104003259d5df1aa89e07a416b243a86141e73",
+      "historical_original_object_sha256": "c2abfa4295bf4974ef0e31d59e3af410cde46d4a743443e6ef23e094308f0ccd",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureCertificate",
+      "bytes": 28712,
+      "sha256": "2ea8e019d8b754f2442a500221a3cb3cbeb9130b420007d4333484d344bd750c",
+      "source_sha256": "b9a0c057b60781c02bd79397bea5d86673d86c88217a1e66e921f5587fb4af4a",
+      "historical_original_object_sha256": "b46959c584b798700a2697546edeb34cc4d3707def8ba1047ff886f4dc2d4c19",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRectangles",
+      "bytes": 134608,
+      "sha256": "94a8b78eab1a136d4179c13299afd7678da51c92c00003915a01795cac93416c",
+      "source_sha256": "56dfba1015cdfcabe4172d3746a30d2ba2caef75733fa04d161615414132bef8",
+      "historical_original_object_sha256": "ab05722614b162e61debbb48daa41aaedd5b1c6011ccb916f71d8bd499692ff4",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up1210",
+      "bytes": 139408,
+      "sha256": "5bfe63a1917651b1f55ce4d801aab38e7c70b90eb0b7ae1be8f4e47fe3d372dd",
+      "source_sha256": "8cf2de35283d961dc320852f001bc03da12bad47747cbf5b08d06cfa5e6cb084",
+      "historical_original_object_sha256": "749b0cc1567e346e57eeff6b2fb7457921c33b21d85dc9cc675297d46f4c7e0d",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up1210Data",
+      "bytes": 101024,
+      "sha256": "f60b9466c36aec20915e8161b224cc674d3be52493a170c0ed6d4bf18f7871ca",
+      "source_sha256": "b53d512fe6ff16393ad516838469f06f63347c57788d76f7b6f581a95b747753",
+      "historical_original_object_sha256": "441429a557fc451a3208521e44db2cf6d93ca725e357b147d7a6c890e776f1c6",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up25b",
+      "bytes": 139472,
+      "sha256": "6a6579a6b614809fb65210e4eae922c8a020f078f8e752837d9934031ac3d1a5",
+      "source_sha256": "b96a1ab026c55f3800bdbfde86c917dbfe091ce7608d49c23d8f4d533689ec1e",
+      "historical_original_object_sha256": "352215ea1317b3c9dcda1151cba910ac70cf8164fcd92ab8a5c84a2a5c9ec6bf",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up25bData",
+      "bytes": 100800,
+      "sha256": "15625335fed59a4bd14ff12162fb8d9c9cfc20888050ae810fa33c04f4090714",
+      "source_sha256": "7c592145803a780e9e627e23acd0baa16acb5927d663271d20bea7d070484159",
+      "historical_original_object_sha256": "905a1f1e8b9f39c361c09f7877d90a09390e5d699f6a58dedb39fedff3df4b90",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up50b",
+      "bytes": 141208,
+      "sha256": "b5ed8f5ac28fca9a989c7f5e1f3f0af3673c0e4272ed025a88e8a16dc804f586",
+      "source_sha256": "9063ed5ea6767754cf514dfe142e90a140cafead37558a70e57618262f64edc7",
+      "historical_original_object_sha256": "e91a25fa82707a760e0781de946982a862abd1a93fb911fe4067839dc85aa5ec",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up50bData",
+      "bytes": 98232,
+      "sha256": "e09fd67206498802e277baf310596135502403c6a2f58c74c9780ea3549b59e4",
+      "source_sha256": "377fb836923ab2dcf5b9745bfea5c5ff4d921dfe0130b28b3f32f85cd6e2398b",
+      "historical_original_object_sha256": "ce97837df20588e4a6d1ae55cd343ae327b85c6b8f7b441f0f08ddb4fa0163c3",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up513",
+      "bytes": 134872,
+      "sha256": "7e2acaff5f44bb95f05c1c97a486f08ac1f0eb29f1c8acf7e013108e77016a9c",
+      "source_sha256": "455b62bcc1d2854a01cfc05c913d18d069a515b76c214d72d4d98544a7e0b1a3",
+      "historical_original_object_sha256": "9c258b39ba3863c64f8575dc826f38b311079609711ee9eb0d760994b3c540a9",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureRows.Up513Data",
+      "bytes": 97144,
+      "sha256": "2bc85307300f3ccd64cdfab52487652a6ffaa0977b0684d37737f4c51d855cba",
+      "source_sha256": "88f5d463c4293ee2b5cc9e53ccb1bc3b0d7757dd24d142b9636971b8492fbfee",
+      "historical_original_object_sha256": "093c7234ccc4a43fbd09a3f90e69ba72884aa5c955554acde1c2ec567e76bf74",
+      "logical_declarations_equal": true
+    },
+    {
+      "module": "HalfOrder.Middle.CurvatureStrict",
+      "bytes": 11904,
+      "sha256": "fda3a7026ccc03d9866b0a8ec92e6703bf56929a965b836428bbce8dc3e1736c",
+      "source_sha256": "f1429ef9b7469bf630fc77ebfb804bbf09db1f5cd5a86f7d37f51ffbe7cf7deb",
+      "historical_original_object_sha256": "f2f12cb5b772c6c268406e47a404fc071ba7fc03dc5c92a86ddb4b8a18ca3f78",
+      "logical_declarations_equal": true
+    }
+  ],
+  "interpretation": "These 13 ordinary object files were reconstructed from previously stored logical declarations. The historical procedure compared names, imports, and ConstantInfo records including theorem values. It did not rerun their source files. A public source-only rebuild must compile these dependencies from source in the same way as every other local module."
+}

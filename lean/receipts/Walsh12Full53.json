@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "Walsh12Full53",
+  "scope": "completed Walsh support and restriction-tree extension",
+  "source_file": "Walsh12Full53.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "source elaboration and kernel readback with imported ordinary objects and grouped historical declarations",
+  "historical_receipt": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Walsh12Full53.json",
+    "sha256": "eaa0d0b90f7692848368c048c7982805d16335f3746c8b4898fd64d8b60711c7",
+    "bytes": 2335
+  },
+  "historical_log": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Walsh12Full53.log",
+    "sha256": "1a6cef40494fc7a912063844c516ad3f5f5b574f8c9406915b511c0c6036dff8",
+    "bytes": 603
+  },
+  "historical_checkpoint_manifest_sha256": "c2e36c123955c38365ca787d818151673cda1440e2efb0175f82c09b90d43a14",
+  "recorded_fields": {
+    "module": "Walsh12Full53",
+    "target": "HalfOrder.SortedChord52.Certified12.hit_distance",
+    "status": "compiled",
+    "start_utc": "2026-12-14T03:54:30.816902+00:00",
+    "end_utc": "2026-12-14T03:54:55.942359+00:00",
+    "source_sha256": "9a85c67d725e88c1f4ee315802d1b37f7a9ae661998438fd82a178420dd50292",
+    "object_sha256": "cd35e9bc202050eff4c51dbfd72aefad373dfd7f9f2b3ed867e27306e7edac8b",
+    "object_bytes": 89560,
+    "driver_sha256": "12f3bc8fa20f24f94cd540ebcb28303f380e9d47f4c3d5789997071fa16e3f1a",
+    "kernel_report_sha256": "7bd7f897182b5874a9ca0d148caca94f3282407003bd4df9bf9c8888d0f4844f",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "driver_unchanged": true,
+    "stop_reason": "",
+    "seconds": 25.125363754999853,
+    "max_rss_mib": 4628.296875,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.hit_full",
+      "HalfOrder.SortedChord52.Certified12.dimension13",
+      "HalfOrder.SortedChord52.Certified12.tree_hellinger",
+      "HalfOrder.SortedChord52.Certified12.correlation_immune",
+      "HalfOrder.SortedChord52.Certified12.critical_projection",
+      "HalfOrder.SortedChord52.Certified12.absolute_rate",
+      "HalfOrder.SortedChord52.Certified12.free_rate",
+      "HalfOrder.SortedChord52.Certified12.tree_spectral",
+      "HalfOrder.SortedChord52.Certified12.tree_distance",
+      "HalfOrder.SortedChord52.Certified12.hit_distance"
+    ],
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "transitive_constants": 658749
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false,
+    "driver_hash_matches_receipt": true,
+    "kernel_report_hash_matches_receipt": true
+  },
+  "printed_axiom_reports": [],
+  "historical_kernel_report": {
+    "checkpoint": "53G",
+    "member": "project/finite12/compile_logs/Walsh12Full53_kernel.json",
+    "sha256": "7bd7f897182b5874a9ca0d148caca94f3282407003bd4df9bf9c8888d0f4844f",
+    "bytes": 3010
+  },
+  "kernel_report_fields": {
+    "trust_level": 0,
+    "transitive_constants": 658749,
+    "target_type": "Exists.{1} Real (fun (c : Real) => And (LT.lt.{0} Real Real.instLT (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) c) (forall {n : Nat} {f : (HalfOrder.Cube n) -> Bool}, (HalfOrder.SortedChord52.Hit (OfNat.ofNat.{0} Nat 12 (instOfNatNat 12)) n f) -> (Exists.{1} ((HalfOrder.Cube n) -> Bool) (fun (d : (HalfOrder.Cube n) -> Bool) => And (HalfOrder.SignedDictator n d) (forall (\u03c1 : Real), (LE.le.{0} Real Real.instLE (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) \u03c1) -> (LE.le.{0} Real Real.instLE \u03c1 (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))) -> (let b : Real := HMul.hMul.{0, 0, 0} Real Real Real (instHMul.{0} Real Real.instMul) (HMul.hMul.{0, 0, 0} Real Real Real (instHMul.{0} Real Real.instMul) (HMul.hMul.{0, 0, 0} Real Real Real (instHMul.{0} Real Real.instMul) c (HSub.hSub.{0, 0, 0} Real Real Real (instHSub.{0} Real Real.instSub) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne)) (HPow.hPow.{0, 0, 0} Real Nat Real (instHPow.{0, 0} Real Nat (Monoid.toNatPow.{0} Real Real.instMonoid)) \u03c1 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))))) (HPow.hPow.{0, 0, 0} Real Nat Real (instHPow.{0, 0} Real Nat (Monoid.toNatPow.{0} Real Real.instMonoid)) \u03c1 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)))) (HalfOrder.HighNoise.distance n f d); And (LE.le.{0} Real Real.instLE b (HalfOrder.gapRho n \u03c1 f)) (And (LE.le.{0} Real Real.instLE b (HalfOrder.gapRho n \u03c1 (fun (y : HalfOrder.Cube n) => Bool.not (f y)))) (LE.le.{0} Real Real.instLE (HMul.hMul.{0, 0, 0} Real Real Real (instHMul.{0} Real Real.instMul) (OfNat.ofNat.{0} Real 2 (instOfNatAtLeastTwo.{0} Real 2 Real.instNatCast (instNatAtLeastTwo (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0))))) b) (HalfOrder.HighNoise.hellingerGapRho n \u03c1 f)))))))))",
+    "target": "HalfOrder.SortedChord52.Certified12.hit_distance",
+    "status": "source elaborated and kernel readback checked",
+    "source_elaboration": true,
+    "serialized_declarations_equal": true,
+    "seconds": 23,
+    "positive_test_checked": true,
+    "new_theorems": [
+      "HalfOrder.SortedChord52.Certified12.hit_full",
+      "HalfOrder.SortedChord52.Certified12.dimension13",
+      "HalfOrder.SortedChord52.Certified12.tree_hellinger",
+      "HalfOrder.SortedChord52.Certified12.correlation_immune",
+      "HalfOrder.SortedChord52.Certified12.critical_projection",
+      "HalfOrder.SortedChord52.Certified12.absolute_rate",
+      "HalfOrder.SortedChord52.Certified12.free_rate",
+      "HalfOrder.SortedChord52.Certified12.tree_spectral",
+      "HalfOrder.SortedChord52.Certified12.tree_distance",
+      "HalfOrder.SortedChord52.Certified12.hit_distance"
+    ],
+    "new_constants": 10,
+    "negative_test_rejected": true,
+    "module": "Walsh12Full53",
+    "load_extensions": true,
+    "header_imports_preserved": true,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "axiom_check_scope": "all new theorem declarations in this module"
+}

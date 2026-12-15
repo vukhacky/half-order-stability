@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "UnbalancedConcavity54",
+  "scope": "completed unbalanced singleton family",
+  "source_file": "UnbalancedConcavity54.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "ordinary Lean source compilation with existing imported objects",
+  "historical_receipt": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/UnbalancedConcavity54.json",
+    "sha256": "653a6097eaefbafe17503b0457eb7f42f2508f48353ecbbc370732266ae2dcdc",
+    "bytes": 1079
+  },
+  "historical_log": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/UnbalancedConcavity54.log",
+    "sha256": "99cde0ce56d31eb4363f99ab15ec8940703c7a4ff429be91583fadaabe847afa",
+    "bytes": 353
+  },
+  "historical_checkpoint_manifest_sha256": "63ed444043b139a44c1ffe9078a2a954be2b8a69a646a9bedbb6b26faf9059c0",
+  "recorded_fields": {
+    "module": "UnbalancedConcavity54",
+    "status": "compiled",
+    "start_utc": "2026-12-14T10:51:41.226283+00:00",
+    "end_utc": "2026-12-14T10:51:50.720954+00:00",
+    "source_sha256": "eccb177cf4e766a9342124bb2ab117557359a7de91d511612569039b52228a02",
+    "object_sha256": "a1be7c63b2a3b912e44152547a0f4096e9ed71148694f4bb4eec1cd96c99f13d",
+    "object_bytes": 116736,
+    "exit_code": 0,
+    "source_unchanged": true,
+    "stop_reason": "",
+    "seconds": 9.494646087994624,
+    "max_rss_mib": 2486.40234375
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false
+  },
+  "printed_axiom_reports": [
+    {
+      "theorem": "HalfOrder.UnbalancedBase54.noise_profile_concave54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.UnbalancedBase54.singleton_concavity54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.UnbalancedBase54.singleton_nine_all_bands_unconditional54",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axiom_check_scope": "the named declarations in printed_axiom_reports",
+  "historical_dependency_note": "The curvature dependency was reconstructed from historical logical declarations, not freshly recompiled from its original source. See curvature-restoration.json. The newly compiled target is ordinary source."
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "record_kind": "sanitized extract of historical compilation evidence",
+  "module": "Assemble54B",
+  "scope": "completed transition-chart aggregate",
+  "source_file": "Assemble54B.lean",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "method": "ordinary Lean source compilation with existing imported objects",
+  "historical_receipt": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/Assemble54B.json",
+    "sha256": "b3d40c5171893f601c83947de18194c26a174458b8fe5a596551e03cba5a7574",
+    "bytes": 1050
+  },
+  "historical_log": {
+    "checkpoint": "54C",
+    "member": "project/work52/compile_logs/Assemble54B.log",
+    "sha256": "20cabb91d555cf5ffdc03140560b18298268c9f3f67bd338d2189b05a7ab7579",
+    "bytes": 791
+  },
+  "historical_checkpoint_manifest_sha256": "63ed444043b139a44c1ffe9078a2a954be2b8a69a646a9bedbb6b26faf9059c0",
+  "recorded_fields": {
+    "module": "Assemble54B",
+    "status": "compiled",
+    "start_utc": "2026-12-14T09:49:55.670760+00:00",
+    "end_utc": "2026-12-14T09:52:09.605516+00:00",
+    "source_sha256": "9b5f8e9f74ded6df2c67ad6c1b467fa4a970bf792f97599c5a178878bb8e039c",
+    "object_sha256": "07c07ce5e1fca87f0f254da86f74b2b29246069dae45d873b25136b1e3db2327",
+    "object_bytes": 75488,
+    "exit_code": 0,
+    "source_unchanged": true,
+    "stop_reason": "",
+    "seconds": 133.9347663160006,
+    "max_rss_mib": 5882.23828125
+  },
+  "verified_now": {
+    "source_hash_matches_receipt": true,
+    "object_hash_matches_receipt": true,
+    "source_object_receipt_log_match_checkpoint_manifest": true,
+    "lean_invoked": false,
+    "fresh_clean_source_rebuild": false
+  },
+  "printed_axiom_reports": [
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.fresh",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.added_count",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.pending_count",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.solved_count",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.iff_remaining",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "HalfOrder.Middle.TransitionRelease.Batch54B.product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "axiom_check_scope": "the named declarations in printed_axiom_reports"
+}
